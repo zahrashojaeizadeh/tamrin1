@@ -1,0 +1,13 @@
+import { Component } from '@angular/core';
+import { RouterOutlet, RouterLinkWithHref, RouterLinkActive } from '@angular/router';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  templateUrl: './app.html',
+  styleUrls: ['./app.css'],
+  imports: [RouterOutlet, RouterLinkWithHref, RouterLinkActive]
+})
+export class AppComponent {
+  title = 'Resume App';
+}
